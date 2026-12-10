@@ -1,0 +1,41 @@
+{
+  "title": "Statistics Canada Quarterly Rent Statistics, public release charts 2 and 3",
+  "doi": "10.25318/4610009201-eng",
+  "common_release": "https://www150.statcan.gc.ca/n1/daily-quotidien/250625/dq250625b-eng.htm",
+  "reference_date": "2025-06-25",
+  "retrieval_date": "2026-12-08",
+  "licence": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+  "attribution": "Adapted from Statistics Canada, Quarterly rent statistics, first quarter 2019 to first quarter 2025, June 25, 2025, charts 2 and 3. This does not constitute an endorsement by Statistics Canada of this product.",
+  "series": [
+    {
+      "category": "apartment-2br",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/250625/cg-b002-png-eng.htm",
+      "quarters": 25,
+      "geographies": 6,
+      "exact_table_lines": "40–64"
+    },
+    {
+      "category": "room",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/250625/cg-b003-png-eng.htm",
+      "quarters": 25,
+      "geographies": 6,
+      "exact_table_lines": "40–64"
+    }
+  ],
+  "rows": 300,
+  "normalisation": "Numeric public HTML chart-description tables transcribed exactly by column and chronological quarter. Numeric thousands separators stripped, category and CMA label translated into stable slugs. No artwork, full cube, publisher marks, paid rent, microdata, numeric model extrapolation, or row flags included.",
+  "quality": "Historical experimental advertised averages in nominal CAD per month; chart pages give no row-specific flags or as-of release vintages for historic quarters. No Q2 2025 or later. Published 2025 chart vintage not an as-of publication backtest.",
+  "access": "Separately published dated HTML chart data tables accessed through web connector. The later full cube ZIP download remains denied and was not obtained or retried.",
+  "categories": [
+    "whole two-bedroom apartment",
+    "one room listed for rent"
+  ],
+  "geography": {
+    "montreal": "Montréal",
+    "ottawa-gatineau-qc": "Ottawa–Gatineau (Quebec part)",
+    "ottawa-gatineau-on": "Ottawa–Gatineau (Ontario part)",
+    "toronto": "Toronto",
+    "calgary": "Calgary",
+    "vancouver": "Vancouver"
+  }
+}
