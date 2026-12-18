@@ -26,9 +26,7 @@ An authorized retained Zillow Research file reproduced 142 monthly ZORI observat
 
 - [f02.py](f02.py)
 
-## Visual evidence
-
-No screenshot is bundled with this review snapshot. The professional case study retains the existing labeled visual evidence.
+## Case study
 
 [Professional case study: decisions, findings and limits](https://app.notion.com/p/43298b9d180981a5b451ec0aecbca9d1)
 
