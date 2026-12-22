@@ -1,6 +1,6 @@
 # Rental Market Intelligence
 
-Compare comparable rental indicators and provider assumptions without passing scenario estimates off as market observations.
+A market observation and a provider's assumption should not share the same label. Compare comparable rental indicators while keeping modeled scenarios visibly separate.
 
 ## Run locally
 
@@ -28,10 +28,10 @@ An authorized retained Zillow Research file reproduced 142 monthly ZORI observat
 
 ## Case study
 
-[Professional case study: decisions, findings and limits](https://app.notion.com/p/43298b9d180981a5b451ec0aecbca9d1)
+[Portfolio case index](https://app.notion.com/p/43d98b9d1809817ba545c5c5d28013b0)
 
 ## Sources and redistribution
 
-Private review snapshot; no public distribution license is granted here.
+Portfolio demonstration. Copyright remains with the author; no public reuse license has been granted. See source notices for third-party data.
 
 Included references: [DATA-NOTICES.md](DATA-NOTICES.md).
